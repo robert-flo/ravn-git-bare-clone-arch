@@ -1,0 +1,8 @@
+# Config del hijo en modo dependencia (schema/paquete.schema.json de pj-template-arch valida).
+# template_ref es el SHA de robert-flo/pj-template-arch del que este repo depende.
+pkgname: "ravn-git-bare-clone"
+fuente: "robert-flo/ravn-git-bare-clone"
+canal: "stable"
+template_ref: "1ef92d9ebbb2d6016ddcc0b306a43a07d6b13b5d"
+extras:
+  - docs/research/t3code-aur-upstream-automation.md
