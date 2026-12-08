@@ -1,6 +1,6 @@
 pkgbase = ravn-git-bare-clone
 	pkgdesc = Launcher y runtime modular de clonación bare y gestión de worktrees
-	pkgver = 0.3.2
+	pkgver = 0.3.3
 	pkgrel = 1
 	url = https://github.com/robert-flo/ravn-git-bare-clone
 	arch = any
@@ -11,7 +11,7 @@ pkgbase = ravn-git-bare-clone
 	depends = github-cli
 	depends = jq
 	options = !debug
-	source = ravn-git-bare-clone-0.3.2.tar.gz::https://github.com/robert-flo/ravn-git-bare-clone/archive/refs/tags/v0.3.2.tar.gz
-	sha256sums = 0e63a898ddfaea9b0ac3fdc20f146b8da01d9ba5712285deba780336c29ad118
+	source = ravn-git-bare-clone-0.3.3.tar.gz::https://github.com/robert-flo/ravn-git-bare-clone/archive/refs/tags/v0.3.3.tar.gz
+	sha256sums = c6c82a1bf8b893989754e5312b3f14acf648a1bfc374c3a1128686998cbc5c46
 
 pkgname = ravn-git-bare-clone
