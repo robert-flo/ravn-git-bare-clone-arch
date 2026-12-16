@@ -1,7 +1,7 @@
 # Maintainer: Roberto Flores <25asab015@ujmd.edu.sv>
 
 pkgname=ravn-git-bare-clone
-pkgver=0.4.0
+pkgver=0.5.0
 pkgrel=1
 pkgdesc='Launcher y runtime modular de clonación bare y gestión de worktrees'
 arch=('any')
@@ -12,7 +12,7 @@ depends=('bash' 'git' 'github-cli' 'jq')
 makedepends=('make')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
 sha256sums=(
-  '10b337494ac165a489d0aabc8e875d5022fa503bb8326138bac02749633cff53'
+  'c3983c06f23f3c0b7195fba554fc3aac599a6476a0b45174874d1b535ec6f3d7'
 )
 
 package() {
